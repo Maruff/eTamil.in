@@ -134,7 +134,7 @@ sudo apt update && sudo apt install etamil
 It holds the newest release only, so `apt upgrade` moves you to the next one.
 
 **Docker.** The image runs `etamil` as a non-root user with `/work` as its working directory,
-so mount your folder there. Use a release tag, such as `ghcr.io/maruff/etamil:2.0.0`, rather
+so mount your folder there. Use a release tag, such as `ghcr.io/maruff/etamil:2.0.1`, rather
 than relying on `latest`.
 
 ## Build from source
